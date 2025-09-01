@@ -8,12 +8,3 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 });
-
-document.addEventListener("DOMContentLoaded", () => {
-  const button = document.getElementById("error");
-    if (button) {
-        button.addEventListener("click", () => {
-            alert("Error 404! Page not found");
-        });
-    }   
-});

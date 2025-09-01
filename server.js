@@ -5,7 +5,6 @@ const path = require("path");
 const PORT = 3000;
 
 http.createServer((req, res) => {
-  console.log(`Request for ${req.url} received.`);
   let filePath;
   let contentType = "text/html";
 
